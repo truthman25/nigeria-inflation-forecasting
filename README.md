@@ -1,7 +1,8 @@
 # Comparative Forecasting of Headline Inflation in Nigeria: SARIMA, VAR, and Machine Learning Models
 
 - **Interactive Web Report (GitHub Pages):** https://truthman25.github.io/nigeria-inflation-forecasting/
-- **Formatted Word Manuscript (`.docx`):** [docs/Nigeria_Inflation_Forecasting_Study.docx](docs/Nigeria_Inflation_Forecasting_Study.docx)
+- **Comprehensive Master's Thesis (`.docx`, 12pt Times New Roman, 1.5 Spacing):** [docs/Masters_Thesis_Nigeria_Inflation_Forecasting.docx](docs/Masters_Thesis_Nigeria_Inflation_Forecasting.docx)
+- **Executive Word Report (`.docx`):** [docs/Nigeria_Inflation_Forecasting_Study.docx](docs/Nigeria_Inflation_Forecasting_Study.docx)
 - **Complete Markdown Report:** [docs/final_research_report.md](docs/final_research_report.md)
 - **Audited Primary Dataset (`T = 125`, Jan 2016 – May 2026):** [data/processed/nigeria_macro_monthly.csv](data/processed/nigeria_macro_monthly.csv)
 

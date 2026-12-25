@@ -483,9 +483,10 @@ def build_html() -> None:
     <h1>Comparative Forecasting of Headline Inflation in Nigeria Using SARIMA, Vector Autoregression (VAR), and Machine Learning Models</h1>
     <p class="subtitle">Evaluating the Predictive Contribution of Naira/USD Exchange Rates and Nigerian Petrol (PMS) Pump Prices Across the 2023 Policy Reforms and January 2025 CPI Rebasing (2016–2026)</p>
     <div class="actions">
-      <a class="btn btn-primary" href="docs/Nigeria_Inflation_Forecasting_Study.docx" download>⬇ Download Full Word Report (.docx)</a>
-      <a class="btn btn-secondary" href="data/processed/nigeria_macro_monthly.csv" download>📊 Download Audited Dataset (.csv)</a>
-      <a class="btn btn-secondary" href="{REPO_URL}" target="_blank" rel="noopener">💻 View Python Code on GitHub</a>
+      <a class="btn btn-primary" href="docs/Masters_Thesis_Nigeria_Inflation_Forecasting.docx" download>🎓 Download Master's Thesis (.docx)</a>
+      <a class="btn btn-secondary" href="docs/Nigeria_Inflation_Forecasting_Study.docx" download>⬇ Download Executive Report (.docx)</a>
+      <a class="btn btn-secondary" href="data/processed/nigeria_macro_monthly.csv" download>📊 Audited Dataset (.csv)</a>
+      <a class="btn btn-secondary" href="{REPO_URL}" target="_blank" rel="noopener">💻 Python Code on GitHub</a>
     </div>
     <div class="kpi-grid">
       <div class="kpi-card">
@@ -727,7 +728,7 @@ def build_html() -> None:
 <footer>
   Comparative Forecasting of Headline Inflation in Nigeria (2016–2026) &middot; Audited CBN &amp; NBS Primary Data &middot;
   <a href="{REPO_URL}" target="_blank" rel="noopener" style="color:var(--navy);">GitHub Repository</a> &middot;
-  <a href="docs/Nigeria_Inflation_Forecasting_Study.docx" download style="color:var(--navy);">Download Word (.docx)</a>
+  <a href="docs/Masters_Thesis_Nigeria_Inflation_Forecasting.docx" download style="color:var(--navy);">Download Master's Thesis (.docx)</a>
 </footer>
 
 <script>
