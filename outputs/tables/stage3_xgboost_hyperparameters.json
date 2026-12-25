@@ -1,0 +1,102 @@
+{
+  "h1_std": {
+    "init_train_rows": 71,
+    "xgb_multi_params": {
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 60,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 5,
+      "reg_alpha": 0.1,
+      "reg_lambda": 2.0
+    },
+    "xgb_multi_cv_rmse": 0.492,
+    "xgb_uni_params": {
+      "max_depth": 2,
+      "learning_rate": 0.06,
+      "n_estimators": 60,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 3,
+      "reg_alpha": 0.1,
+      "reg_lambda": 2.0
+    },
+    "xgb_uni_cv_rmse": 0.4382
+  },
+  "h3_std": {
+    "init_train_rows": 69,
+    "xgb_multi_params": {
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "n_estimators": 60,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 3,
+      "reg_alpha": 1.0,
+      "reg_lambda": 2.0
+    },
+    "xgb_multi_cv_rmse": 1.3359,
+    "xgb_uni_params": {
+      "max_depth": 2,
+      "learning_rate": 0.06,
+      "n_estimators": 60,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 5,
+      "reg_alpha": 0.1,
+      "reg_lambda": 5.0
+    },
+    "xgb_uni_cv_rmse": 1.2667
+  },
+  "h6_std": {
+    "init_train_rows": 66,
+    "xgb_multi_params": {
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "n_estimators": 60,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 5,
+      "reg_alpha": 1.0,
+      "reg_lambda": 5.0
+    },
+    "xgb_multi_cv_rmse": 2.6911,
+    "xgb_uni_params": {
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "n_estimators": 60,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 5,
+      "reg_alpha": 1.0,
+      "reg_lambda": 5.0
+    },
+    "xgb_uni_cv_rmse": 2.5791
+  },
+  "h1_break": {
+    "init_train_rows": 71,
+    "xgb_multi_params": {
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 60,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 5,
+      "reg_alpha": 0.1,
+      "reg_lambda": 2.0
+    },
+    "xgb_multi_cv_rmse": 0.492,
+    "xgb_uni_params": {
+      "max_depth": 2,
+      "learning_rate": 0.06,
+      "n_estimators": 60,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 3,
+      "reg_alpha": 0.1,
+      "reg_lambda": 2.0
+    },
+    "xgb_uni_cv_rmse": 0.4382
+  }
+}

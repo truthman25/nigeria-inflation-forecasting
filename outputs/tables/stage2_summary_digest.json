@@ -1,0 +1,109 @@
+{
+  "var_levels_lag_order": {
+    "Track_A_2016_2024": {
+      "levels_AIC": 12,
+      "levels_BIC": 2,
+      "levels_HQIC": 9
+    },
+    "Track_B_2016_2026": {
+      "levels_AIC": 12,
+      "levels_BIC": 1,
+      "levels_HQIC": 12
+    }
+  },
+  "outliers_flagged_count": 80,
+  "granger_sig_5pct_track_a": [
+    {
+      "direction": "Delta ln(FX) -> Delta Inflation",
+      "lag": 1,
+      "f_stat": 4.1852,
+      "f_pvalue": 0.04333
+    },
+    {
+      "direction": "Delta ln(FX) -> Delta Inflation",
+      "lag": 12,
+      "f_stat": 2.3306,
+      "f_pvalue": 0.01418
+    },
+    {
+      "direction": "Delta ln(PMS) -> Delta Inflation",
+      "lag": 1,
+      "f_stat": 11.6502,
+      "f_pvalue": 0.00092
+    },
+    {
+      "direction": "Delta ln(PMS) -> Delta Inflation",
+      "lag": 2,
+      "f_stat": 7.1893,
+      "f_pvalue": 0.00121
+    },
+    {
+      "direction": "Delta ln(PMS) -> Delta Inflation",
+      "lag": 3,
+      "f_stat": 6.0442,
+      "f_pvalue": 0.00081
+    },
+    {
+      "direction": "Delta ln(PMS) -> Delta Inflation",
+      "lag": 4,
+      "f_stat": 3.4339,
+      "f_pvalue": 0.0115
+    },
+    {
+      "direction": "Delta ln(PMS) -> Delta Inflation",
+      "lag": 6,
+      "f_stat": 2.5262,
+      "f_pvalue": 0.0265
+    },
+    {
+      "direction": "Delta ln(PMS) -> Delta Inflation",
+      "lag": 12,
+      "f_stat": 2.1833,
+      "f_pvalue": 0.0218
+    },
+    {
+      "direction": "Delta ln(PMS) -> Delta ln(FX)",
+      "lag": 12,
+      "f_stat": 10.3606,
+      "f_pvalue": 0.0
+    }
+  ],
+  "granger_sig_5pct_track_b": [
+    {
+      "direction": "Delta ln(FX) -> Delta Inflation",
+      "lag": 1,
+      "f_stat": 6.7014,
+      "f_pvalue": 0.01082
+    },
+    {
+      "direction": "Delta ln(FX) -> Delta Inflation",
+      "lag": 2,
+      "f_stat": 3.4351,
+      "f_pvalue": 0.03551
+    },
+    {
+      "direction": "Delta ln(FX) -> Delta Inflation",
+      "lag": 12,
+      "f_stat": 9.6018,
+      "f_pvalue": 0.0
+    },
+    {
+      "direction": "Delta ln(PMS) -> Delta Inflation",
+      "lag": 1,
+      "f_stat": 5.5646,
+      "f_pvalue": 0.01994
+    },
+    {
+      "direction": "Delta ln(PMS) -> Delta Inflation",
+      "lag": 2,
+      "f_stat": 3.6993,
+      "f_pvalue": 0.02768
+    },
+    {
+      "direction": "Delta ln(PMS) -> Delta ln(FX)",
+      "lag": 12,
+      "f_stat": 10.2077,
+      "f_pvalue": 0.0
+    }
+  ]
+}

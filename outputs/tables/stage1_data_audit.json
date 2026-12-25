@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-25T15:10:56",
+  "common_start": "2016-01",
+  "common_end": "2026-05",
+  "total_calendar_months": 125,
+  "complete_case_months": 125,
+  "missing_counts": {
+    "inflation_yoy": 0,
+    "fx_usd_central_mean": 0,
+    "pms_price_ngn": 0
+  },
+  "missing_dates": {
+    "inflation_yoy": [],
+    "fx_usd_central_mean": [],
+    "pms_price_ngn": []
+  },
+  "source_ranges": {
+    "cbn_inflation": [
+      "2003-01",
+      "2026-11",
+      287
+    ],
+    "cbn_fx_usd": [
+      "2001-12",
+      "2026-12",
+      301
+    ],
+    "nbs_pms": [
+      "2016-01",
+      "2026-05",
+      125
+    ],
+    "nbs_cpi_2024base": [
+      "2023-01",
+      "2026-11",
+      47
+    ]
+  },
+  "summary_stats_core": {
+    "inflation_yoy": {
+      "count": 125.0,
+      "mean": 18.4439,
+      "std": 6.6392,
+      "min": 9.62,
+      "25%": 13.22,
+      "50%": 16.48,
+      "75%": 21.82,
+      "max": 34.8
+    },
+    "fx_usd_central_mean": {
+      "count": 125.0,
+      "mean": 629.9932,
+      "std": 486.0565,
+      "min": 196.5,
+      "25%": 305.9022,
+      "50%": 379.5,
+      "75%": 796.438,
+      "max": 1670.2764
+    },
+    "pms_price_ngn": {
+      "count": 125.0,
+      "mean": 391.3047,
+      "std": 392.2136,
+      "min": 99.8,
+      "25%": 146.8186,
+      "50%": 165.9055,
+      "75%": 630.6344,
+      "max": 1596.2458
+    }
+  }
+}

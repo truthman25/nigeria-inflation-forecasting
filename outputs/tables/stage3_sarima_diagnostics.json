@@ -1,0 +1,43 @@
+{
+  "selected_order": [
+    2,
+    1,
+    2
+  ],
+  "selected_seasonal_order": [
+    0,
+    0,
+    1,
+    12
+  ],
+  "train_aic": 49.584,
+  "train_bic": 64.097,
+  "track_a_aic": 98.408,
+  "track_a_bic": 114.445,
+  "ljung_box_track_a": {
+    "lag_6": {
+      "stat": 5.2375,
+      "p_value": 0.5137
+    },
+    "lag_12": {
+      "stat": 7.6593,
+      "p_value": 0.8112
+    },
+    "lag_18": {
+      "stat": 11.8281,
+      "p_value": 0.856
+    },
+    "lag_24": {
+      "stat": 19.7476,
+      "p_value": 0.711
+    }
+  },
+  "jarque_bera_track_a": {
+    "stat": 62.7787,
+    "p_value": 0.0
+  },
+  "arch_lm6_track_a": {
+    "stat": 0.9923,
+    "p_value": 0.9859
+  }
+}

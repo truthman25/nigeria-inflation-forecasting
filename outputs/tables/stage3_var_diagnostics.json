@@ -1,0 +1,22 @@
+{
+  "var_lag_p": 1,
+  "is_stable": true,
+  "max_eigenvalue_modulus": 0.7138,
+  "whiteness_portmanteau_p": 0.0114,
+  "normality_jb_p": 0.0,
+  "fevd_h12_fx_first": {
+    "horizon": 12.0,
+    "share_fx_pct": 13.78,
+    "share_pms_pct": 11.93,
+    "share_own_infl_pct": 74.29,
+    "combined_fx_pms_pct": 25.71
+  },
+  "fevd_h12_pms_first_robustness": {
+    "share_pms_pct": 19.65,
+    "share_fx_pct": 6.06,
+    "share_own_infl_pct": 74.29,
+    "combined_fx_pms_pct": 25.71
+  },
+  "cum_irf_h12_fx_pp": 0.5738,
+  "cum_irf_h12_pms_pp": 0.5331
+}

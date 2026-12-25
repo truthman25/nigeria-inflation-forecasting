@@ -1,0 +1,81 @@
+variable,label,date,monthly_change,modified_z,tukey_3xIQR,documented_macro_event
+d_infl,Delta Inflation (pp),2025-01,-7.19,-13.9,True,"NBS CPI Rebasing (2024=100 base year, COICOP 2018, 934 varieties)"
+d_infl,Delta Inflation (pp),2025-08,-1.8,-3.66,False,Market/seasonal fluctuation (verified official release)
+d_infl,Delta Inflation (pp),2025-09,-2.16,-4.34,True,Post-rebase seasonal harvest disinflation
+d_infl,Delta Inflation (pp),2025-10,-2.01,-4.06,False,Continued post-rebase disinflation
+d_infl,Delta Inflation (pp),2025-12,-2.18,-4.38,True,Year-end base-effect disinflation (rebased 2024=100)
+d_ln_fx_pct,Delta ln(FX) (%),2016-06,16.289,126.94,True,CBN abandons N197/$ peg; flexible interbank FX regime
+d_ln_fx_pct,Delta ln(FX) (%),2016-07,24.028,187.3,True,Second-stage Naira float adjustment to ~N305/$
+d_ln_fx_pct,Delta ln(FX) (%),2016-08,5.026,39.09,True,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2016-09,-1.468,-11.56,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2020-03,6.508,50.65,True,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2020-04,9.734,75.81,True,COVID-19 oil-price shock official FX devaluation
+d_ln_fx_pct,Delta ln(FX) (%),2020-08,4.418,34.35,True,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2020-09,0.718,5.49,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2021-05,4.545,35.34,True,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2021-06,3.104,24.1,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2022-01,0.824,6.32,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2022-08,1.166,8.98,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2022-09,2.068,16.02,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2022-10,1.703,13.18,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2022-11,1.313,10.13,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2022-12,0.922,7.08,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2023-01,1.998,15.47,False,Pre-election fuel scarcity & depot price surge
+d_ln_fx_pct,Delta ln(FX) (%),2023-02,1.192,9.19,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2023-06,27.701,215.95,True,Federal petrol subsidy removal (May 29) & CBN FX unification (Jun 14)
+d_ln_fx_pct,Delta ln(FX) (%),2023-07,23.639,184.27,True,Continued post-unification FX depreciation
+d_ln_fx_pct,Delta ln(FX) (%),2023-08,-1.07,-8.46,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2023-10,4.509,35.06,True,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2023-11,4.45,34.59,True,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2023-12,7.934,61.77,True,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2024-01,4.323,33.61,True,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2024-02,46.974,366.27,True,CBN NAFEM/NFEM market-clearing FX convergence (+60% MoM)
+d_ln_fx_pct,Delta ln(FX) (%),2024-04,-20.034,-156.37,True,CBN FX backlog clearance & monetary tightening rally (-18% MoM)
+d_ln_fx_pct,Delta ln(FX) (%),2024-05,14.923,116.28,True,Rebound FX depreciation (+16% MoM)
+d_ln_fx_pct,Delta ln(FX) (%),2024-06,3.167,24.59,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2024-07,5.118,39.81,True,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2024-08,1.739,13.45,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2024-09,1.921,14.87,False,Full NNPCL / Dangote Refinery retail PMS price deregulation
+d_ln_fx_pct,Delta ln(FX) (%),2024-10,1.409,10.88,False,Second-wave PMS pump-price deregulation adjustment
+d_ln_fx_pct,Delta ln(FX) (%),2024-11,1.789,13.84,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2024-12,-7.264,-56.77,True,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2025-01,-1.153,-9.11,False,"NBS CPI Rebasing (2024=100 base year, COICOP 2018, 934 varieties)"
+d_ln_fx_pct,Delta ln(FX) (%),2025-02,-2.304,-18.08,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2025-03,1.678,12.98,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2025-04,4.403,34.23,True,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2025-06,-2.889,-22.64,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2025-07,-1.263,-9.96,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2025-09,-2.439,-19.13,False,Post-rebase seasonal harvest disinflation
+d_ln_fx_pct,Delta ln(FX) (%),2025-10,-2.588,-20.29,False,Continued post-rebase disinflation
+d_ln_fx_pct,Delta ln(FX) (%),2025-11,-1.081,-8.54,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2025-12,0.484,3.66,False,Year-end base-effect disinflation (rebased 2024=100)
+d_ln_fx_pct,Delta ln(FX) (%),2026-01,-2.396,-18.8,False,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2026-02,-4.403,-34.45,True,Market/seasonal fluctuation (verified official release)
+d_ln_fx_pct,Delta ln(FX) (%),2026-03,1.74,13.46,False,2026 PMS pump-price surge
+d_ln_fx_pct,Delta ln(FX) (%),2026-04,-1.321,-10.42,False,Continued 2026 PMS pump-price surge
+d_ln_fx_pct,Delta ln(FX) (%),2026-05,0.643,4.9,False,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2016-02,-9.367,-4.98,False,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2016-03,30.728,15.96,True,2016 fuel scarcity spike prior to May 2016 PMS cap revision
+d_ln_pms_pct,Delta ln(PMS) (%),2016-04,18.208,9.42,True,Acute PMS scarcity peak (N162.80/L)
+d_ln_pms_pct,Delta ln(PMS) (%),2016-05,-7.989,-4.26,False,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2017-12,16.536,8.55,True,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2018-01,10.537,5.41,False,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2018-02,-10.145,-5.39,False,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2018-04,-7.627,-4.07,False,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2020-04,-10.551,-5.6,True,COVID-19 oil-price shock official FX devaluation
+d_ln_pms_pct,Delta ln(PMS) (%),2020-07,10.83,5.57,False,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2020-09,7.932,4.05,False,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2022-03,8.366,4.28,False,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2022-04,-7.092,-3.79,False,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2022-07,7.719,3.94,False,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2023-01,22.075,11.44,True,Pre-election fuel scarcity & depot price surge
+d_ln_pms_pct,Delta ln(PMS) (%),2023-06,82.956,43.23,True,Federal petrol subsidy removal (May 29) & CBN FX unification (Jun 14)
+d_ln_pms_pct,Delta ln(PMS) (%),2023-07,9.521,4.88,False,Continued post-unification FX depreciation
+d_ln_pms_pct,Delta ln(PMS) (%),2024-05,9.304,4.77,False,Rebound FX depreciation (+16% MoM)
+d_ln_pms_pct,Delta ln(PMS) (%),2024-08,7.488,3.82,False,Market/seasonal fluctuation (verified official release)
+d_ln_pms_pct,Delta ln(PMS) (%),2024-09,21.579,11.18,True,Full NNPCL / Dangote Refinery retail PMS price deregulation
+d_ln_pms_pct,Delta ln(PMS) (%),2024-10,13.959,7.2,True,Second-wave PMS pump-price deregulation adjustment
+d_ln_pms_pct,Delta ln(PMS) (%),2025-05,-18.719,-9.86,True,Domestic refinery price competition & PMS price reduction
+d_ln_pms_pct,Delta ln(PMS) (%),2025-10,8.084,4.13,False,Continued post-rebase disinflation
+d_ln_pms_pct,Delta ln(PMS) (%),2026-03,20.332,10.53,True,2026 PMS pump-price surge
+d_ln_pms_pct,Delta ln(PMS) (%),2026-04,17.367,8.98,True,Continued 2026 PMS pump-price surge

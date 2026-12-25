@@ -1,0 +1,655 @@
+date,pms_price_ngn,method,n_states_checked,source_file,sheet,priority
+2016-01-01,109.6,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2016-01-01,109.6,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2016-01-01,109.6,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2016-01-01,109.6,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2016-01-01,109.6,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2016-01-01,109.6,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2016-01-01,109.6,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2016-01-01,109.6,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2016-01-01,109.6,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2016-01-01,109.6,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2016-01-01,109.6,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2016-02-01,99.8,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2016-02-01,99.8,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2016-03-01,135.7,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2016-03-01,135.7,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2016-04-01,162.8,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2016-04-01,162.8,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2016-05-01,150.3,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2016-05-01,150.3,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2016-06-01,148.5,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2016-06-01,148.5,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2016-07-01,147.7,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2016-07-01,147.7,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2016-08-01,147.3,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2016-08-01,147.3,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2016-09-01,146.3,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2016-09-01,146.3,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2016-10-01,145.9,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2016-10-01,145.9,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2016-11-01,146.7,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2016-11-01,146.7,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2016-12-01,146.7,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2016-12-01,146.7,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2017-01-01,148.7,official_average_row,37,PMS_2017_01.xlsx,Sheet1,10
+2017-01-01,148.7,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2017-02-01,149.80777138030976,official_average_row,37,PMS_2017_02.xlsx,Sheet1,11
+2017-03-01,149.3947930476259,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2017-03-01,149.3947930476259,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2017-03-01,149.3947930476259,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2017-03-01,149.3947930476259,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2017-03-01,149.3947930476259,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2017-03-01,149.3947930476259,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2017-03-01,149.3947930476259,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2017-03-01,149.3947930476259,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2017-03-01,149.3947930476259,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2017-04-01,149.86681442737944,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2017-04-01,149.86681442737944,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2017-04-01,149.86681442737944,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2017-04-01,149.86681442737944,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2017-04-01,149.86681442737944,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2017-04-01,149.86681442737944,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2017-04-01,149.86681442737944,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2017-04-01,149.86681442737944,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2017-04-01,149.86681442737944,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2017-05-01,150.69085077688186,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2017-05-01,150.69085077688186,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2017-05-01,150.69085077688186,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2017-05-01,150.69085077688186,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2017-05-01,150.69085077688186,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2017-05-01,150.69085077688186,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2017-05-01,150.69085077688186,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2017-05-01,150.69085077688186,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2017-05-01,150.69085077688186,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2017-06-01,150.28468290909905,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2017-06-01,150.28468290909905,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2017-06-01,150.28468290909905,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2017-06-01,150.28468290909905,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2017-06-01,150.28468290909905,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2017-06-01,150.28468290909905,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2017-06-01,150.28468290909905,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2017-06-01,150.28468290909905,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2017-06-01,150.28468290909905,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2017-07-01,148.20722729222726,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2017-07-01,148.20722729222726,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2017-07-01,148.20722729222726,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2017-07-01,148.20722729222726,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2017-07-01,148.20722729222726,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2017-07-01,148.20722729222726,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2017-07-01,148.20722729222726,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2017-07-01,148.20722729222726,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2017-07-01,148.20722729222726,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2017-08-01,144.4343314248577,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2017-08-01,144.4343314248577,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2017-08-01,144.4343314248577,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2017-08-01,144.4343314248577,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2017-08-01,144.4343314248577,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2017-08-01,144.4343314248577,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2017-08-01,144.4343314248577,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2017-08-01,144.4343314248577,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2017-08-01,144.4343314248577,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2017-09-01,144.51740498834323,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2017-09-01,144.51740498834323,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2017-09-01,144.51740498834323,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2017-09-01,144.51740498834323,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2017-09-01,144.51740498834323,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2017-09-01,144.51740498834323,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2017-09-01,144.51740498834323,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2017-09-01,144.51740498834323,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2017-09-01,144.51740498834323,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2017-10-01,145.99138778627272,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2017-10-01,145.99138778627272,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2017-10-01,145.99138778627272,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2017-10-01,145.99138778627272,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2017-10-01,145.99138778627272,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2017-10-01,145.99138778627272,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2017-10-01,145.99138778627272,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2017-10-01,145.99138778627272,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2017-10-01,145.99138778627272,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2017-11-01,145.60432432432432,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2017-11-01,145.60432432432432,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2017-11-01,145.60432432432432,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2017-11-01,145.60432432432432,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2017-11-01,145.60432432432432,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2017-11-01,145.60432432432432,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2017-11-01,145.60432432432432,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2017-11-01,145.60432432432432,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2017-11-01,145.60432432432432,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2017-12-01,171.78608230887644,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2017-12-01,171.78608230887644,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2017-12-01,171.78608230887644,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2017-12-01,171.78608230887644,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2017-12-01,171.78608230887644,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2017-12-01,171.78608230887644,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2017-12-01,171.78608230887644,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2017-12-01,171.78608230887644,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2017-12-01,171.78608230887644,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2018-01-01,190.8748888068837,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2018-01-01,190.8748888068837,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2018-01-01,190.8748888068837,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2018-01-01,190.8748888068837,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2018-01-01,190.8748888068837,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2018-01-01,190.8748888068837,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2018-01-01,190.8748888068837,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2018-01-01,190.8748888068837,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2018-01-01,190.8748888068837,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2018-02-01,172.46054996605204,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2018-02-01,172.46054996605204,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2018-02-01,172.46054996605204,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2018-02-01,172.46054996605204,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2018-02-01,172.46054996605204,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2018-02-01,172.46054996605204,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2018-02-01,172.46054996605204,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2018-02-01,172.46054996605204,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2018-02-01,172.46054996605204,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2018-03-01,163.39486486486484,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2018-03-01,163.39486486486484,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2018-03-01,163.39486486486484,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2018-03-01,163.39486486486484,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2018-03-01,163.39486486486484,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2018-03-01,163.39486486486484,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2018-03-01,163.39486486486484,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2018-03-01,163.39486486486484,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2018-03-01,163.39486486486484,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2018-04-01,151.39594594594593,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2018-04-01,151.39594594594593,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2018-04-01,151.39594594594593,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2018-04-01,151.39594594594593,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2018-04-01,151.39594594594593,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2018-04-01,151.39594594594593,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2018-04-01,151.39594594594593,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2018-04-01,151.39594594594593,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2018-04-01,151.39594594594593,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2018-05-01,150.1654054054054,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2018-05-01,150.1654054054054,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2018-05-01,150.1654054054054,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2018-05-01,150.1654054054054,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2018-05-01,150.1654054054054,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2018-05-01,150.1654054054054,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2018-05-01,150.1654054054054,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2018-05-01,150.1654054054054,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2018-05-01,150.1654054054054,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2018-06-01,148.08691436249478,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2018-06-01,148.08691436249478,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2018-06-01,148.08691436249478,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2018-06-01,148.08691436249478,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2018-06-01,148.08691436249478,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2018-06-01,148.08691436249478,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2018-06-01,148.08691436249478,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2018-06-01,148.08691436249478,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2018-06-01,148.08691436249478,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2018-07-01,146.81857281715375,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2018-07-01,146.81857281715375,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2018-07-01,146.81857281715375,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2018-07-01,146.81857281715375,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2018-07-01,146.81857281715375,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2018-07-01,146.81857281715375,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2018-07-01,146.81857281715375,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2018-07-01,146.81857281715375,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2018-07-01,146.81857281715375,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2018-08-01,146.89988610423384,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2018-08-01,146.89988610423384,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2018-08-01,146.89988610423384,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2018-08-01,146.89988610423384,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2018-08-01,146.89988610423384,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2018-08-01,146.89988610423384,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2018-08-01,146.89988610423384,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2018-08-01,146.89988610423384,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2018-08-01,146.89988610423384,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2018-09-01,147.330106853791,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2018-09-01,147.330106853791,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2018-09-01,147.330106853791,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2018-09-01,147.330106853791,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2018-09-01,147.330106853791,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2018-09-01,147.330106853791,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2018-09-01,147.330106853791,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2018-09-01,147.330106853791,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2018-09-01,147.330106853791,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2018-10-01,147.22502361728235,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2018-10-01,147.22502361728235,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2018-10-01,147.22502361728235,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2018-10-01,147.22502361728235,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2018-10-01,147.22502361728235,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2018-10-01,147.22502361728235,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2018-10-01,147.22502361728235,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2018-10-01,147.22502361728235,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2018-10-01,147.22502361728235,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2018-11-01,147.45856981850983,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2018-11-01,147.45856981850983,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2018-11-01,147.45856981850983,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2018-11-01,147.45856981850983,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2018-11-01,147.45856981850983,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2018-11-01,147.45856981850983,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2018-11-01,147.45856981850983,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2018-11-01,147.45856981850983,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2018-11-01,147.45856981850983,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2018-12-01,145.77674847651625,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2018-12-01,145.77674847651625,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2018-12-01,145.77674847651625,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2018-12-01,145.77674847651625,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2018-12-01,145.77674847651625,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2018-12-01,145.77674847651625,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2018-12-01,145.77674847651625,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2018-12-01,145.77674847651625,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2018-12-01,145.77674847651625,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2019-01-01,145.70052761296373,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2019-01-01,145.70052761296373,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2019-01-01,145.70052761296373,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2019-01-01,145.70052761296373,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2019-01-01,145.70052761296373,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2019-01-01,145.70052761296373,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2019-01-01,145.70052761296373,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2019-01-01,145.70052761296373,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2019-01-01,145.70052761296373,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2019-02-01,145.29176235503638,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2019-02-01,145.29176235503638,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2019-02-01,145.29176235503638,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2019-02-01,145.29176235503638,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2019-02-01,145.29176235503638,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2019-02-01,145.29176235503638,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2019-02-01,145.29176235503638,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2019-02-01,145.29176235503638,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2019-02-01,145.29176235503638,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2019-03-01,145.32202304616368,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2019-03-01,145.32202304616368,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2019-03-01,145.32202304616368,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2019-03-01,145.32202304616368,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2019-03-01,145.32202304616368,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2019-03-01,145.32202304616368,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2019-03-01,145.32202304616368,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2019-03-01,145.32202304616368,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2019-03-01,145.32202304616368,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2019-04-01,145.9231774526212,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2019-04-01,145.9231774526212,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2019-04-01,145.9231774526212,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2019-04-01,145.9231774526212,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2019-04-01,145.9231774526212,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2019-04-01,145.9231774526212,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2019-04-01,145.9231774526212,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2019-04-01,145.9231774526212,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2019-04-01,145.9231774526212,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2019-05-01,145.03319174404504,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2019-05-01,145.03319174404504,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2019-05-01,145.03319174404504,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2019-05-01,145.03319174404504,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2019-05-01,145.03319174404504,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2019-05-01,145.03319174404504,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2019-05-01,145.03319174404504,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2019-05-01,145.03319174404504,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2019-05-01,145.03319174404504,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2019-06-01,145.359207562884,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2019-06-01,145.359207562884,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2019-06-01,145.359207562884,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2019-06-01,145.359207562884,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2019-06-01,145.359207562884,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2019-06-01,145.359207562884,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2019-06-01,145.359207562884,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2019-06-01,145.359207562884,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2019-06-01,145.359207562884,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2019-07-01,145.0265792703801,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2019-07-01,145.0265792703801,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2019-07-01,145.0265792703801,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2019-07-01,145.0265792703801,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2019-07-01,145.0265792703801,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2019-07-01,145.0265792703801,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2019-07-01,145.0265792703801,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2019-07-01,145.0265792703801,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2019-07-01,145.0265792703801,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2019-08-01,145.48270270270268,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2019-08-01,145.48270270270268,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2019-08-01,145.48270270270268,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2019-08-01,145.48270270270268,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2019-08-01,145.48270270270268,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2019-08-01,145.48270270270268,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2019-08-01,145.48270270270268,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2019-08-01,145.48270270270268,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2019-08-01,145.48270270270268,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2019-09-01,145.53084565731768,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2019-09-01,145.53084565731768,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2019-09-01,145.53084565731768,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2019-09-01,145.53084565731768,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2019-09-01,145.53084565731768,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2019-09-01,145.53084565731768,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2019-09-01,145.53084565731768,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2019-09-01,145.53084565731768,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2019-09-01,145.53084565731768,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2019-10-01,145.47544812485557,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2019-10-01,145.47544812485557,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2019-10-01,145.47544812485557,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2019-10-01,145.47544812485557,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2019-10-01,145.47544812485557,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2019-10-01,145.47544812485557,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2019-10-01,145.47544812485557,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2019-10-01,145.47544812485557,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2019-10-01,145.47544812485557,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2019-11-01,145.94422158845526,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2019-11-01,145.94422158845526,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2019-11-01,145.94422158845526,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2019-11-01,145.94422158845526,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2019-11-01,145.94422158845526,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2019-11-01,145.94422158845526,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2019-11-01,145.94422158845526,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2019-11-01,145.94422158845526,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2019-11-01,145.94422158845526,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2019-12-01,145.34859868900892,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2019-12-01,145.34859868900892,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2019-12-01,145.34859868900892,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2019-12-01,145.34859868900892,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2019-12-01,145.34859868900892,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2019-12-01,145.34859868900892,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2019-12-01,145.34859868900892,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2019-12-01,145.34859868900892,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2019-12-01,145.34859868900892,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2020-01-01,145.36891891891895,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2020-01-01,145.36891891891895,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2020-01-01,145.36891891891895,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2020-01-01,145.36891891891895,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2020-01-01,145.36891891891895,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2020-01-01,145.36891891891895,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2020-01-01,145.36891891891895,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2020-01-01,145.36891891891895,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2020-01-01,145.36891891891895,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2020-02-01,145.41385866960803,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2020-02-01,145.41385866960803,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2020-02-01,145.41385866960803,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2020-02-01,145.41385866960803,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2020-02-01,145.41385866960803,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2020-02-01,145.41385866960803,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2020-02-01,145.41385866960803,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2020-02-01,145.41385866960803,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2020-02-01,145.41385866960803,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2020-03-01,145.39993443922813,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2020-03-01,145.39993443922813,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2020-03-01,145.39993443922813,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2020-03-01,145.39993443922813,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2020-03-01,145.39993443922813,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2020-03-01,145.39993443922813,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2020-03-01,145.39993443922813,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2020-03-01,145.39993443922813,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2020-03-01,145.39993443922813,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2020-04-01,130.8403989315754,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2020-04-01,130.8403989315754,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2020-04-01,130.8403989315754,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2020-04-01,130.8403989315754,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2020-04-01,130.8403989315754,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2020-04-01,130.8403989315754,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2020-04-01,130.8403989315754,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2020-04-01,130.8403989315754,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2020-04-01,130.8403989315754,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2020-05-01,129.6733687889953,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2020-05-01,129.6733687889953,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2020-05-01,129.6733687889953,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2020-05-01,129.6733687889953,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2020-05-01,129.6733687889953,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2020-05-01,129.6733687889953,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2020-05-01,129.6733687889953,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2020-05-01,129.6733687889953,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2020-05-01,129.6733687889953,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2020-06-01,128.88349915594497,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2020-06-01,128.88349915594497,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2020-06-01,128.88349915594497,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2020-06-01,128.88349915594497,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2020-06-01,128.88349915594497,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2020-06-01,128.88349915594497,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2020-06-01,128.88349915594497,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2020-06-01,128.88349915594497,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2020-06-01,128.88349915594497,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2020-07-01,143.62608791472977,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2020-07-01,143.62608791472977,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2020-07-01,143.62608791472977,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2020-07-01,143.62608791472977,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2020-07-01,143.62608791472977,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2020-07-01,143.62608791472977,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2020-07-01,143.62608791472977,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2020-07-01,143.62608791472977,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2020-07-01,143.62608791472977,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2020-08-01,148.7752156581696,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2020-08-01,148.7752156581696,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2020-08-01,148.7752156581696,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2020-08-01,148.7752156581696,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2020-08-01,148.7752156581696,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2020-08-01,148.7752156581696,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2020-08-01,148.7752156581696,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2020-08-01,148.7752156581696,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2020-08-01,148.7752156581696,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2020-09-01,161.05723924184923,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2020-09-01,161.05723924184923,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2020-09-01,161.05723924184923,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2020-09-01,161.05723924184923,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2020-09-01,161.05723924184923,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2020-09-01,161.05723924184923,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2020-09-01,161.05723924184923,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2020-09-01,161.05723924184923,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2020-09-01,161.05723924184923,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2020-10-01,161.1701547622134,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2020-10-01,161.1701547622134,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2020-10-01,161.1701547622134,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2020-10-01,161.1701547622134,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2020-10-01,161.1701547622134,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2020-10-01,161.1701547622134,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2020-10-01,161.1701547622134,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2020-10-01,161.1701547622134,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2020-10-01,161.1701547622134,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2020-10-01,161.1701547622134,official_average_row,37,elibrary_202110_PMS_Fuel OCTOBER 2021.xlsx,FUEL OCTOBER 2021,202110
+2020-11-01,167.27414264346928,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2020-11-01,167.27414264346928,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2020-11-01,167.27414264346928,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2020-11-01,167.27414264346928,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2020-11-01,167.27414264346928,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2020-11-01,167.27414264346928,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2020-11-01,167.27414264346928,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2020-11-01,167.27414264346928,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2020-11-01,167.27414264346928,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2020-11-01,167.27414264346928,official_average_row,37,elibrary_202111_PMS_Fuel NOVEMBER 2021.xlsx,FUEL NOVEMBER 2021,202111
+2020-12-01,165.69908335221803,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2020-12-01,165.69908335221803,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2020-12-01,165.69908335221803,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2020-12-01,165.69908335221803,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2020-12-01,165.69908335221803,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2020-12-01,165.69908335221803,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2020-12-01,165.69908335221803,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2020-12-01,165.69908335221803,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2020-12-01,165.69908335221803,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2021-01-01,164.09449162385926,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2021-01-01,164.09449162385926,official_average_row,37,elibrary_202101_pms jan 2021.xlsx,Sheet1,202101
+2021-01-01,164.09449162385926,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2021-01-01,164.09449162385926,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2021-01-01,164.09449162385926,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2021-01-01,164.09449162385926,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2021-01-01,164.09449162385926,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2021-01-01,164.09449162385926,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2021-01-01,164.09449162385926,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2021-01-01,164.094491623859,official_average_row,37,elibrary_202201_PMS_Fuel JANUARY 2022.xlsx,FUEL JANUARY 2022,202201
+2021-02-01,166.2396343893453,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2021-02-01,166.2396343893453,official_average_row,37,elibrary_202102_pms feb 2021.xlsx,Sheet1,202102
+2021-02-01,166.2396343893453,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2021-02-01,166.2396343893453,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2021-02-01,166.2396343893453,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2021-02-01,166.2396343893453,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2021-02-01,166.2396343893453,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2021-02-01,166.2396343893453,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2021-02-01,166.23963438934533,official_average_row,37,elibrary_202202_FEBRUARY 2022 REPORT FUEL.xlsx,FEBRUARY 2022,202202
+2021-03-01,172.67901620369227,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2021-03-01,172.67901620369227,official_average_row,37,elibrary_202103_pms march 2021.xlsx,Sheet1,202103
+2021-03-01,172.67901620369227,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2021-03-01,172.67901620369227,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2021-03-01,172.67901620369227,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2021-03-01,172.67901620369227,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2021-03-01,172.67901620369227,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2021-03-01,172.679016203692,official_average_row,37,elibrary_202203_PMS_Fuel MARCH 2022.xlsx,FUEL MARCH 2022,202203
+2021-04-01,166.38166609159254,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2021-04-01,166.38166609159254,official_average_row,37,elibrary_202104_pms april 2021.xlsx,Sheet1,202104
+2021-04-01,166.38166609159254,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2021-04-01,166.38166609159254,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2021-04-01,166.38166609159254,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2021-04-01,166.38166609159254,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2021-04-01,166.38166609159256,official_average_row,37,elibrary_202204_PMS_Fuel april 2022.xlsx,FUEL APRIL 2022,202204
+2021-05-01,168.06317342381584,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2021-05-01,168.06317342381584,official_average_row,37,elibrary_202105_pms may 2021.xlsx,Sheet1,202105
+2021-05-01,168.06317342381584,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2021-05-01,168.06317342381584,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2021-05-01,168.06317342381584,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2021-05-01,168.0631734238158,official_average_row,37,elibrary_202205_PMS_Fuel Report May 2022.xlsx,MAY 2022,202205
+2021-06-01,165.60757287832286,official_average_row,37,PMS_2021_06_cumulative.xlsx,Sheet1,20
+2021-06-01,165.60757287832286,official_average_row,37,elibrary_202106_pms june 2021.xlsx,Sheet1,202106
+2021-06-01,165.60757287832286,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2021-06-01,165.60757287832286,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2021-06-01,165.60757287832286,official_average_row,49,elibrary_202206_PMS_Fuel JUNE 2022.xlsx,PMS JUNE 2022,202206
+2021-07-01,165.90553061725188,official_average_row,37,elibrary_202107_pms july 2021.xlsx,Sheet1,202107
+2021-07-01,165.90553061725188,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2021-07-01,165.90553061725188,official_average_row,49,elibrary_202207_PMS_Fuel JULY 2022.xlsx,PMS JULY 2022,202207
+2021-08-01,164.9087161706403,official_average_row,37,elibrary_202108_PMS_Fuel AUGUST 2021.xlsx,FUELAugust 2021,202108
+2021-08-01,164.9087161706403,official_average_row,47,elibrary_202208_PMS_Fuel AUGUST 2022.xlsx,FUEL AUGUST 2022,202208
+2021-09-01,164.8501634382862,mean_of_37_states,37,elibrary_202109_PMS_Fuel SEPTEMBER 2021.xlsx,FUEL August 2021 sept 21,202109
+2021-09-01,164.8501634382862,official_average_row,37,elibrary_202110_PMS_Fuel OCTOBER 2021.xlsx,FUEL OCTOBER 2021,202110
+2021-09-01,164.8501634382862,official_average_row,37,elibrary_202209_PMS_Fuel SEPT 2022.xlsx,PMS SEPT 2022,202209
+2021-10-01,165.60359892201998,official_average_row,37,elibrary_202110_PMS_Fuel OCTOBER 2021.xlsx,FUEL OCTOBER 2021,202110
+2021-10-01,165.60359892201998,official_average_row,37,elibrary_202111_PMS_Fuel NOVEMBER 2021.xlsx,FUEL NOVEMBER 2021,202111
+2021-10-01,165.60359892201998,official_average_row,37,elibrary_202210_PMS_Fuel OCT 2022.xlsx,PMS OCT 2022,202210
+2021-11-01,167.59776370302686,official_average_row,37,elibrary_202111_PMS_Fuel NOVEMBER 2021.xlsx,FUEL NOVEMBER 2021,202111
+2021-11-01,167.59776370302689,official_average_row,37,elibrary_202211_PMS_Fuel NOV 2022.xlsx,PMS NOV 2022,202211
+2021-12-01,165.7675548153489,official_average_row,37,elibrary_202112_PMS_Fuel DECEMBER 2021.xlsx,FUEL DECEMBER 2021,202112
+2021-12-01,165.767554815349,official_average_row,37,elibrary_202201_PMS_Fuel JANUARY 2022.xlsx,FUEL JANUARY 2022,202201
+2021-12-01,165.76755481534894,official_average_row,37,elibrary_202212_PMS_Fuel DEC 2022.xlsx,PMS DEC 2022,202212
+2022-01-01,166.39865510192905,official_average_row,37,elibrary_202201_PMS_Fuel JANUARY 2022.xlsx,FUEL JANUARY 2022,202201
+2022-01-01,166.39865510192905,official_average_row,37,elibrary_202202_FEBRUARY 2022 REPORT FUEL.xlsx,FEBRUARY 2022,202202
+2022-01-01,166.3986551019291,official_average_row,37,elibrary_202301_PMS_Fuel JAN 2023.xlsx,PMS JAN 2023,202301
+2022-02-01,170.42475652664274,official_average_row,37,elibrary_202202_FEBRUARY 2022 REPORT FUEL.xlsx,FEBRUARY 2022,202202
+2022-02-01,170.42475652664274,official_average_row,37,elibrary_202203_PMS_Fuel MARCH 2022.xlsx,FUEL MARCH 2022,202203
+2022-03-01,185.296636469256,official_average_row,37,elibrary_202203_PMS_Fuel MARCH 2022.xlsx,FUEL MARCH 2022,202203
+2022-03-01,185.29663646925644,official_average_row,37,elibrary_202204_PMS_Fuel april 2022.xlsx,FUEL APRIL 2022,202204
+2022-03-01,185.2966364692564,official_average_row,37,elibrary_202303_PMS Fuel MARCH 2023.xlsx,PMS MAR 2023,202303
+2022-04-01,172.61027027027026,official_average_row,37,elibrary_202204_PMS_Fuel april 2022.xlsx,FUEL APRIL 2022,202204
+2022-04-01,172.61027027027026,official_average_row,37,elibrary_202205_PMS_Fuel Report May 2022.xlsx,MAY 2022,202205
+2022-04-01,172.6102702702703,official_average_row,37,elibrary_202304_PMS Fuel APR 2023.xlsx,PMS APR 2023,202304
+2022-05-01,173.079869810133,official_average_row,37,elibrary_202205_PMS_Fuel Report May 2022.xlsx,MAY 2022,202205
+2022-05-01,173.079869810133,official_average_row,43,elibrary_202206_PMS_Fuel JUNE 2022.xlsx,PMS JUNE 2022,202206
+2022-05-01,173.079869810133,official_average_row,37,elibrary_202305_PMS Fuel MAY 2023.xlsx,PMS MAY 2023,202305
+2022-06-01,175.894939026518,official_average_row,43,elibrary_202206_PMS_Fuel JUNE 2022.xlsx,PMS JUNE 2022,202206
+2022-06-01,175.894939026518,official_average_row,43,elibrary_202207_PMS_Fuel JULY 2022.xlsx,PMS JULY 2022,202207
+2022-06-01,175.894939026518,official_average_row,37,elibrary_202306_PMS Fuel JUNE 2023.xlsx,PMS JUNE 2023,202306
+2022-07-01,190.01080511521687,official_average_row,43,elibrary_202207_PMS_Fuel JULY 2022.xlsx,PMS JULY 2022,202207
+2022-07-01,190.01080511521684,official_average_row,42,elibrary_202208_PMS_Fuel AUGUST 2022.xlsx,FUEL AUGUST 2022,202208
+2022-07-01,190.01080511521684,official_average_row,37,elibrary_202307_PMS Fuel JULY 2023.xlsx,PMS JUL 2023,202307
+2022-08-01,189.4634414061138,official_average_row,42,elibrary_202208_PMS_Fuel AUGUST 2022.xlsx,FUEL AUGUST 2022,202208
+2022-08-01,189.4634414061138,official_average_row,37,elibrary_202209_PMS_Fuel SEPT 2022.xlsx,PMS SEPT 2022,202209
+2022-08-01,189.4634414061138,official_average_row,37,elibrary_202308_PMS Fuel AUGUST 2023.xlsx,PMS AUG 2023,202308
+2022-09-01,191.6475675675676,official_average_row,37,elibrary_202209_PMS_Fuel SEPT 2022.xlsx,PMS SEPT 2022,202209
+2022-09-01,191.6475675675676,official_average_row,37,elibrary_202210_PMS_Fuel OCT 2022.xlsx,PMS OCT 2022,202210
+2022-09-01,191.6475675675676,official_average_row,37,elibrary_202309_PMS Fuel SEPTEMBER 2023.xlsx,PMS SEPT 2023,202309
+2022-10-01,195.293977404236,official_average_row,37,elibrary_202210_PMS_Fuel OCT 2022.xlsx,PMS OCT 2022,202210
+2022-10-01,195.293977404236,official_average_row,37,elibrary_202211_PMS_Fuel NOV 2022.xlsx,PMS NOV 2022,202211
+2022-10-01,195.29397740423602,official_average_row,37,elibrary_202310_PMS_Fuel_OCTOBER_2023.xlsx,PMS OCT 2023,202310
+2022-11-01,202.47991560241564,official_average_row,37,elibrary_202211_PMS_Fuel NOV 2022.xlsx,PMS NOV 2022,202211
+2022-11-01,202.47991560241564,official_average_row,37,elibrary_202212_PMS_Fuel DEC 2022.xlsx,PMS DEC 2022,202212
+2022-11-01,202.47991560241562,official_average_row,37,elibrary_202311_PMS Fuel NOVEMBER 2023.xlsx,PMS NOVEMBER 2023,202311
+2022-12-01,206.187378949879,official_average_row,37,elibrary_202212_PMS_Fuel DEC 2022.xlsx,PMS DEC 2022,202212
+2022-12-01,206.187378949879,official_average_row,37,elibrary_202301_PMS_Fuel JAN 2023.xlsx,PMS JAN 2023,202301
+2022-12-01,206.187378949879,official_average_row,37,elibrary_202312_PMS_DEC_2023.xlsx,FUEL REPORT DEC 2023,202312
+2023-01-01,257.1187251095145,official_average_row,37,elibrary_202301_PMS_Fuel JAN 2023.xlsx,PMS JAN 2023,202301
+2023-01-01,257.1187251095145,official_average_row,37,elibrary_202401_pms_jan_2024.xlsx,FUEL JANUARY 2024,202401
+2023-02-01,263.75565732758827,mean_of_37_states,37,elibrary_202302_PMS_Fuel FEB 2023.xlsx,FUEL JAN 2023,202302
+2023-02-01,263.7556573275882,official_average_row,37,elibrary_202303_PMS Fuel MARCH 2023.xlsx,PMS MAR 2023,202303
+2023-02-01,263.75565732758827,official_average_row,37,elibrary_202402_PMS_FEB_2024.xlsx,FUEL FEBRUARY 2024,202402
+2023-03-01,264.2895598395599,official_average_row,37,elibrary_202303_PMS Fuel MARCH 2023.xlsx,PMS MAR 2023,202303
+2023-03-01,264.2895598395599,official_average_row,37,elibrary_202304_PMS Fuel APR 2023.xlsx,PMS APR 2023,202304
+2023-03-01,264.28955983955984,official_average_row,37,elibrary_202403_PMS_March_2024.xlsx,FUEL MARCH 2024,202403
+2023-04-01,254.05623080108376,official_average_row,37,elibrary_202304_PMS Fuel APR 2023.xlsx,PMS APR 2023,202304
+2023-04-01,254.05623080108376,official_average_row,37,elibrary_202305_PMS Fuel MAY 2023.xlsx,PMS MAY 2023,202305
+2023-04-01,254.0562308010837,official_average_row,37,elibrary_202404_PMS_APR_2024.xlsx,PMS APRIL 2024,202404
+2023-05-01,238.11330423335068,official_average_row,37,elibrary_202305_PMS Fuel MAY 2023.xlsx,PMS MAY 2023,202305
+2023-05-01,238.11330423335068,official_average_row,37,elibrary_202306_PMS Fuel JUNE 2023.xlsx,PMS JUNE 2023,202306
+2023-06-01,545.8273882891529,official_average_row,37,elibrary_202306_PMS Fuel JUNE 2023.xlsx,PMS JUNE 2023,202306
+2023-06-01,545.8273882891529,official_average_row,37,elibrary_202307_PMS Fuel JULY 2023.xlsx,PMS JUL 2023,202307
+2023-06-01,545.8273882891529,official_average_row,37,elibrary_202406_PMS_June_2024.xlsx,FUEL JUNE 2024,202406
+2023-07-01,600.3475179040968,official_average_row,37,elibrary_202307_PMS Fuel JULY 2023.xlsx,PMS JUL 2023,202307
+2023-07-01,600.3475179040968,official_average_row,37,elibrary_202308_PMS Fuel AUGUST 2023.xlsx,PMS AUG 2023,202308
+2023-07-01,600.3475179040969,official_average_row,37,elibrary_202407_Fuel_July_2024.xlsx,FUEL JULY 2024,202407
+2023-08-01,626.6998403380757,official_average_row,37,elibrary_202308_PMS Fuel AUGUST 2023.xlsx,PMS AUG 2023,202308
+2023-08-01,626.6998403380757,official_average_row,37,elibrary_202309_PMS Fuel SEPTEMBER 2023.xlsx,PMS SEPT 2023,202309
+2023-08-01,626.6998403380757,official_average_row,37,elibrary_202408_PMS_AUG_2024.xlsx,Fuel August 2024,202408
+2023-09-01,626.2121758236234,official_average_row,37,elibrary_202309_PMS Fuel SEPTEMBER 2023.xlsx,PMS SEPT 2023,202309
+2023-09-01,626.2121758236234,official_average_row,37,elibrary_202310_PMS_Fuel_OCTOBER_2023.xlsx,PMS OCT 2023,202310
+2023-09-01,626.2121758236234,official_average_row,37,elibrary_202409_FUEL_SEPT_2024_REPORT.xlsx,Fuel September 2024,202409
+2023-10-01,630.634377835113,official_average_row,37,elibrary_202310_PMS_Fuel_OCTOBER_2023.xlsx,PMS OCT 2023,202310
+2023-10-01,630.634377835113,official_average_row,37,elibrary_202311_PMS Fuel NOVEMBER 2023.xlsx,PMS NOVEMBER 2023,202311
+2023-10-01,630.634377835113,official_average_row,37,elibrary_202410_PMS_OCT_2024_REPORT.xlsx,Fuel_October 2024,202410
+2023-11-01,648.9335520976186,official_average_row,37,elibrary_202311_PMS Fuel NOVEMBER 2023.xlsx,PMS NOVEMBER 2023,202311
+2023-11-01,648.9335520976186,official_average_row,37,elibrary_202312_PMS_DEC_2023.xlsx,FUEL REPORT DEC 2023,202312
+2023-11-01,648.9335520976186,official_average_row,37,cat157_1129_PMS NOV 2024 REPORT.xlsx,November 2024,301129
+2023-12-01,671.8582050654419,official_average_row,37,elibrary_202312_PMS_DEC_2023.xlsx,FUEL REPORT DEC 2023,202312
+2023-12-01,671.8582050654419,official_average_row,37,elibrary_202401_pms_jan_2024.xlsx,FUEL JANUARY 2024,202401
+2023-12-01,671.8582050654419,official_average_row,37,cat157_1137_PMS DECEMBER 2024.xlsx,Fuel December 2024,301137
+2024-01-01,668.2965506834083,official_average_row,37,elibrary_202401_pms_jan_2024.xlsx,FUEL JANUARY 2024,202401
+2024-01-01,668.2965506834083,official_average_row,37,elibrary_202402_PMS_FEB_2024.xlsx,FUEL FEBRUARY 2024,202402
+2024-01-01,668.296550683408,official_average_row,37,cat157_1164_PMS_Jan_2025.xlsx,Fuel January 2025,301164
+2024-02-01,679.3644834566601,official_average_row,37,elibrary_202402_PMS_FEB_2024.xlsx,FUEL FEBRUARY 2024,202402
+2024-02-01,679.3644834566601,official_average_row,37,elibrary_202403_PMS_March_2024.xlsx,FUEL MARCH 2024,202403
+2024-02-01,679.36448345666,official_average_row,37,cat157_1166_PMS_FEB_2025.xlsx,Fuel February 2025,301166
+2024-03-01,696.7872267497107,official_average_row,37,elibrary_202403_PMS_March_2024.xlsx,FUEL MARCH 2024,202403
+2024-03-01,696.7872267497107,official_average_row,37,elibrary_202404_PMS_APR_2024.xlsx,PMS APRIL 2024,202404
+2024-03-01,696.787226749711,official_average_row,37,cat157_1203_PMS Report March 2025.xlsx,Fuel March 2025,301203
+2024-04-01,701.2444250944251,official_average_row,37,elibrary_202404_PMS_APR_2024.xlsx,PMS APRIL 2024,202404
+2024-04-01,701.2444250944251,official_average_row,37,cat157_1215_Fuel_Report_April_2025.xlsx,Fuel April 2025,301215
+2024-05-01,769.6170309432758,official_average_row,37,elibrary_202406_PMS_June_2024.xlsx,FUEL JUNE 2024,202406
+2024-05-01,769.6170309432758,official_average_row,37,cat157_1246_Fuel_Report_May_2025.xlsx,Fuel May 2025,301246
+2024-06-01,750.1722751296668,official_average_row,37,elibrary_202406_PMS_June_2024.xlsx,FUEL JUNE 2024,202406
+2024-06-01,750.1722751296668,official_average_row,37,elibrary_202407_Fuel_July_2024.xlsx,FUEL JULY 2024,202407
+2024-06-01,750.1722751296668,official_average_row,37,cat157_1261_PMS_Report_June_2025.xlsx,Fuel June 2025,301261
+2024-07-01,770.5418841255301,official_average_row,37,elibrary_202407_Fuel_July_2024.xlsx,FUEL JULY 2024,202407
+2024-07-01,770.5418841255301,official_average_row,37,elibrary_202408_PMS_AUG_2024.xlsx,Fuel August 2024,202408
+2024-07-01,770.5418841255301,official_average_row,37,cat157_1277_PMS_Report_JULY_2025.zip::Fuel_Report_July_2025.xlsx,Fuel JULY 2025,301277
+2024-08-01,830.4550088742387,official_average_row,37,elibrary_202408_PMS_AUG_2024.xlsx,Fuel August 2024,202408
+2024-08-01,830.4550088742387,official_average_row,37,elibrary_202409_FUEL_SEPT_2024_REPORT.xlsx,Fuel September 2024,202409
+2024-08-01,830.4550088742387,official_average_row,37,cat157_1357_PMS_Report_AUG_SEPT_2025.zip::PMS AUGUST 2025.xlsx,PMS AUGUST 2025,301357
+2024-09-01,1030.4633875725708,official_average_row,37,elibrary_202409_FUEL_SEPT_2024_REPORT.xlsx,Fuel September 2024,202409
+2024-09-01,1030.4633875725708,official_average_row,37,elibrary_202410_PMS_OCT_2024_REPORT.xlsx,Fuel_October 2024,202410
+2024-09-01,1030.4633875725708,official_average_row,37,cat157_1357_PMS_Report_AUG_SEPT_2025.zip::PMS_SEPTEMBER_2025.xlsx,PMS SEPTEMBER 2025,301357
+2024-10-01,1184.8254225255844,official_average_row,37,elibrary_202410_PMS_OCT_2024_REPORT.xlsx,Fuel_October 2024,202410
+2024-10-01,1184.8254225255844,official_average_row,37,cat157_1129_PMS NOV 2024 REPORT.xlsx,November 2024,301129
+2024-10-01,1184.8254225255844,official_average_row,37,cat157_1314_PMS Report OCTOBER 2025.zip::PMS_OCT_2025.xlsx,PMS_OCT_2025,301314
+2024-11-01,1214.1674524908103,official_average_row,37,cat157_1129_PMS NOV 2024 REPORT.xlsx,November 2024,301129
+2024-11-01,1214.1674524908103,official_average_row,37,cat157_1137_PMS DECEMBER 2024.xlsx,Fuel December 2024,301137
+2024-11-01,1214.1674524908103,official_average_row,37,cat157_1328_PMS_REPORT_NOV_2025.zip::Fuel_NOV_2025.xlsx,Fuel November 2025,301328
+2024-12-01,1189.1212378095613,official_average_row,37,cat157_1137_PMS DECEMBER 2024.xlsx,Fuel December 2024,301137
+2024-12-01,1189.12123780956,official_average_row,37,cat157_1164_PMS_Jan_2025.xlsx,Fuel January 2025,301164
+2024-12-01,1189.1212378095613,official_average_row,37,cat157_1345_PMS_DECEMBER_2025.zip::PMS_DECEMBER_2025.xlsx,Fuel December 2025,301345
+2025-01-01,1258.3446139544,official_average_row,37,cat157_1164_PMS_Jan_2025.xlsx,Fuel January 2025,301164
+2025-01-01,1258.3446139544,official_average_row,37,cat157_1166_PMS_FEB_2025.xlsx,Fuel February 2025,301166
+2025-01-01,1258.344613954397,official_average_row,37,cat157_1358_PMS_Report_JANUARY_2026.zip::PMS_JANUARY_2025.xlsx,Sheet1,301358
+2025-02-01,1245.80113436542,official_average_row,37,cat157_1166_PMS_FEB_2025.xlsx,Fuel February 2025,301166
+2025-02-01,1245.80113436542,official_average_row,37,cat157_1203_PMS Report March 2025.xlsx,Fuel March 2025,301203
+2025-02-01,1245.8011343654223,official_average_row,37,cat157_1374_PMS_Report_FEBRUARY_2026.zip::PMS_FEBRUARY_ 2026.xlsx,Fuel FEBRUARY 2026,301374
+2025-03-01,1261.64576720815,official_average_row,37,cat157_1203_PMS Report March 2025.xlsx,Fuel March 2025,301203
+2025-03-01,1261.6457672081458,official_average_row,37,cat157_1215_Fuel_Report_April_2025.xlsx,Fuel April 2025,301215
+2025-03-01,1261.6457672081458,official_average_row,37,cat157_1398_PMS_Report_MARCH_2026.zip::PMS_March_ 2026.xlsx,Fuel MARCH 2026,301398
+2025-04-01,1239.3271114285071,official_average_row,37,cat157_1215_Fuel_Report_April_2025.xlsx,Fuel April 2025,301215
+2025-04-01,1239.3271114285071,official_average_row,37,cat157_1246_Fuel_Report_May_2025.xlsx,Fuel May 2025,301246
+2025-04-01,1239.32711142851,official_average_row,37,cat157_1410_PMS_APRIL_2026.zip::Fuel APRIL 2026.xlsx,Fuel APRIL 2026,301410
+2025-05-01,1027.7573777589457,official_average_row,37,cat157_1246_Fuel_Report_May_2025.xlsx,Fuel May 2025,301246
+2025-05-01,1027.7573777589457,official_average_row,37,cat157_1261_PMS_Report_June_2025.xlsx,Fuel June 2025,301261
+2025-05-01,1027.7573777589457,official_average_row,37,cat157_1424_PMS_Report_MAY_2026.zip::Fuel_MAY_2026.xlsx,Fuel MAY 2026,301424
+2025-06-01,1037.6594291327074,official_average_row,37,cat157_1261_PMS_Report_June_2025.xlsx,Fuel June 2025,301261
+2025-06-01,1037.6594291327074,official_average_row,37,cat157_1277_PMS_Report_JULY_2025.zip::Fuel_Report_July_2025.xlsx,Fuel JULY 2025,301277
+2025-07-01,1024.9930062617211,official_average_row,37,cat157_1277_PMS_Report_JULY_2025.zip::Fuel_Report_July_2025.xlsx,Fuel JULY 2025,301277
+2025-07-01,1024.9930062617211,official_average_row,37,cat157_1357_PMS_Report_AUG_SEPT_2025.zip::PMS AUGUST 2025.xlsx,PMS AUGUST 2025,301357
+2025-08-01,988.2533804986764,official_average_row,37,cat157_1357_PMS_Report_AUG_SEPT_2025.zip::PMS_SEPTEMBER_2025.xlsx,PMS SEPTEMBER 2025,301357
+2025-08-01,988.2533804986764,official_average_row,37,cat157_1357_PMS_Report_AUG_SEPT_2025.zip::PMS AUGUST 2025.xlsx,PMS AUGUST 2025,301357
+2025-09-01,970.5879660649986,official_average_row,37,cat157_1314_PMS Report OCTOBER 2025.zip::PMS_OCT_2025.xlsx,PMS_OCT_2025,301314
+2025-09-01,970.5879660649986,official_average_row,37,cat157_1357_PMS_Report_AUG_SEPT_2025.zip::PMS_SEPTEMBER_2025.xlsx,PMS SEPTEMBER 2025,301357
+2025-10-01,1052.311547273941,official_average_row,37,cat157_1314_PMS Report OCTOBER 2025.zip::PMS_OCT_2025.xlsx,PMS_OCT_2025,301314
+2025-10-01,1052.311547273941,official_average_row,37,cat157_1328_PMS_REPORT_NOV_2025.zip::Fuel_NOV_2025.xlsx,Fuel November 2025,301328
+2025-11-01,1061.3500169049423,official_average_row,37,cat157_1328_PMS_REPORT_NOV_2025.zip::Fuel_NOV_2025.xlsx,Fuel November 2025,301328
+2025-11-01,1061.3500169049423,official_average_row,37,cat157_1345_PMS_DECEMBER_2025.zip::PMS_DECEMBER_2025.xlsx,Fuel December 2025,301345
+2025-12-01,1048.6271376644258,official_average_row,37,cat157_1345_PMS_DECEMBER_2025.zip::PMS_DECEMBER_2025.xlsx,Fuel December 2025,301345
+2025-12-01,1048.6271376644258,official_average_row,37,cat157_1358_PMS_Report_JANUARY_2026.zip::PMS_JANUARY_2025.xlsx,Sheet1,301358
+2026-01-01,1034.7558449707458,official_average_row,37,cat157_1358_PMS_Report_JANUARY_2026.zip::PMS_JANUARY_2025.xlsx,Sheet1,301358
+2026-01-01,1034.7558449707458,official_average_row,37,cat157_1374_PMS_Report_FEBRUARY_2026.zip::PMS_FEBRUARY_ 2026.xlsx,Fuel FEBRUARY 2026,301374
+2026-02-01,1051.4722455965084,official_average_row,37,cat157_1374_PMS_Report_FEBRUARY_2026.zip::PMS_FEBRUARY_ 2026.xlsx,Fuel FEBRUARY 2026,301374
+2026-02-01,1051.4722455965084,official_average_row,37,cat157_1398_PMS_Report_MARCH_2026.zip::PMS_March_ 2026.xlsx,Fuel MARCH 2026,301398
+2026-03-01,1288.5421005331152,official_average_row,37,cat157_1398_PMS_Report_MARCH_2026.zip::PMS_March_ 2026.xlsx,Fuel MARCH 2026,301398
+2026-03-01,1288.54210053312,official_average_row,37,cat157_1410_PMS_APRIL_2026.zip::Fuel APRIL 2026.xlsx,Fuel APRIL 2026,301410
+2026-04-01,1532.92621691899,official_average_row,37,cat157_1410_PMS_APRIL_2026.zip::Fuel APRIL 2026.xlsx,Fuel APRIL 2026,301410
+2026-04-01,1532.9262169189903,official_average_row,37,cat157_1424_PMS_Report_MAY_2026.zip::Fuel_MAY_2026.xlsx,Fuel MAY 2026,301424
+2026-05-01,1596.2458192931645,official_average_row,37,cat157_1424_PMS_Report_MAY_2026.zip::Fuel_MAY_2026.xlsx,Fuel MAY 2026,301424

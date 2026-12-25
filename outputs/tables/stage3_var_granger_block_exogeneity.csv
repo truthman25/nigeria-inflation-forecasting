@@ -1,0 +1,6 @@
+hypothesis,f_stat,df,p_value
+Delta ln(FX) -> Delta Inflation,1.3404,"(1, 306)",0.24787
+Delta ln(PMS) -> Delta Inflation,8.5376,"(1, 306)",0.00374
+"Joint [FX, PMS] -> Delta Inflation",6.5145,"(2, 306)",0.0017
+Delta Inflation -> Delta ln(FX),0.7698,"(1, 306)",0.38096
+Delta Inflation -> Delta ln(PMS),0.7848,"(1, 306)",0.37638

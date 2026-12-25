@@ -1,0 +1,28 @@
+feature,label,group,gain_pct,perm_rmse_impact,perm_std
+d_infl_t0,Δ Inflation (Lag 1),Inflation History,20.07,0.09014,0.03532
+infl_roll3_mean,Inflation 3m Rolling Mean,Inflation History,8.532,0.00035,0.0037
+d_infl_t1,Δ Inflation (Lag 2),Inflation History,7.326,-0.00388,0.00289
+d_fx_t1,Δ ln(FX) (Lag 2),Exchange Rate (FX),6.403,0.0,0.0
+pms_roll6_std,PMS 6m Rolling Volatility,Petrol Price (PMS),5.752,-0.01055,0.0108
+pms_cum6m,PMS 6m Cumulative Growth,Petrol Price (PMS),5.44,-0.00131,0.00066
+fx_roll6_std,FX 6m Rolling Volatility,Exchange Rate (FX),5.266,0.0,0.0
+fx_cum6m,FX 6m Cumulative Depreciation,Exchange Rate (FX),5.236,0.0,0.0
+d_infl_t2,Δ Inflation (Lag 3),Inflation History,3.783,-0.00096,0.00104
+pms_cum3m,PMS 3m Cumulative Growth,Petrol Price (PMS),3.384,0.00111,0.00052
+infl_12m_change,Inflation 12m Cumulative Δ,Inflation History,3.098,0.00239,0.00153
+d_fx_t0,Δ ln(FX) (Lag 1),Exchange Rate (FX),3.023,-0.00215,0.005
+d_infl_t3,Δ Inflation (Lag 4),Inflation History,2.032,0.00196,0.00227
+d_pms_t2,Δ ln(PMS) (Lag 3),Petrol Price (PMS),1.956,-7e-05,0.00026
+fx_cum3m,FX 3m Cumulative Depreciation,Exchange Rate (FX),1.919,-0.00598,0.00345
+d_infl_t5,Δ Inflation (Lag 6),Inflation History,1.894,0.00051,0.00041
+d_infl_t11,Δ Inflation (Lag 12),Inflation History,1.829,-0.00011,0.00092
+d_fx_t3,Δ ln(FX) (Lag 4),Exchange Rate (FX),1.785,0.00216,0.00079
+infl_roll6_std,Inflation 6m Rolling SD,Inflation History,1.71,-0.00166,0.00133
+fx_pms_cum3m_interact,FX × PMS 3m Shock Interaction,FX × PMS Interaction,1.696,1e-05,0.00024
+d_pms_t0,Δ ln(PMS) (Lag 1),Petrol Price (PMS),1.574,-0.00015,0.00014
+d_pms_t3,Δ ln(PMS) (Lag 4),Petrol Price (PMS),1.525,0.00023,0.00102
+infl_roll6_mean,Inflation 6m Rolling Mean,Inflation History,1.361,-0.0008,0.00049
+target_month_sin,Seasonality: sin(Month),Seasonality,1.241,-0.00098,0.00147
+target_month_cos,Seasonality: cos(Month),Seasonality,0.856,0.0,0.0
+d_pms_t1,Δ ln(PMS) (Lag 2),Petrol Price (PMS),0.676,0.00023,0.00024
+d_fx_t2,Δ ln(FX) (Lag 3),Exchange Rate (FX),0.633,3e-05,0.00017
